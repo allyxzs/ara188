@@ -1,0 +1,10 @@
+*.go linguist-language=Go
+bin/ara188 linguist-language=Go
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
+*.gif binary
+*.png binary
+*.md text
+*.json text
+bin/ara188 text eol=lf
+Makefile text eol=lf
