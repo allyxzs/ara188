@@ -1,0 +1,9 @@
+{
+  "cidade": "Vale do Sol (fictícia)",
+  "dias": [
+    {"data": "2026-12-10", "temp_min": 21, "temp_max": 31, "chuva_mm": 0, "vento_kmh": 14, "umidade": 58, "condicao": "sol"},
+    {"data": "2026-12-12", "temp_min": 23, "temp_max": 34, "chuva_mm": 4, "vento_kmh": 18, "umidade": 64, "condicao": "pancadas à tarde"},
+    {"data": "2026-12-14", "temp_min": 19, "temp_max": 27, "chuva_mm": 32, "vento_kmh": 38, "umidade": 85, "condicao": "frente fria"},
+    {"data": "2026-12-16", "temp_min": 18, "temp_max": 28, "chuva_mm": 0, "vento_kmh": 15, "umidade": 60, "condicao": "sol entre nuvens"}
+  ]
+}
